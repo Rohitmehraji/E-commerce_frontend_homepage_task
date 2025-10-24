@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSphere - Trendy Beauty on Flipkart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">ShopSphere</div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Beauty</a></li>
+        <li><a href="#">Skincare</a></li>
+        <li><a href="#">Trending</a></li>
+        <li><a href="#">Account</a></li>
+      </ul>
+    </nav>
+    <div class="header-icons">
+      <button aria-label="Search"><span class="icon-search">🔍</span></button>
+      <button aria-label="Cart"><span class="icon-cart">🛒</span><span id="cart-count" class="badge">0</span></button>
+      <button aria-label="Wishlist"><span class="icon-heart">❤️</span></button>
+    </div>
+  </header>
+
+  <!-- Hero Banner Carousel -->
+  <section class="hero-carousel" aria-label="Promotions">
+    <div class="carousel-track">
+      <div class="carousel-slide active">
+        <a href="https://www.flipkart.com/beauty-and-personal-care/pr?sid=t06" target="_blank">
+        <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/hgl/h/z/h/strobe-cream-30gm-instant-illumination-primer-moisturizer-highlighter-sotrue-original-imagh8xqxxe8fq7q.jpeg?q=70" alt="Trending Strobe Cream Flipkart">
+        <div class="carousel-caption">
+          <h1>Trendy Beauty</h1>
+          <p>Discover India's most loved skincare and makeup</p>
+          <span class="btn primary">Shop Flipkart Beauty</span>
+        </div>
+        </a>
+      </div>
+      <div class="carousel-slide">
+        <a href="https://www.flipkart.com/beauty-and-grooming/makeup/pr?sid=g9b%2Cffi" target="_blank">
+        <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/make-up-kit/u/o/m/-original-imaghsrsnhntnfcg.jpeg?q=70" alt="Top Makeup Kits Flipkart">
+        <div class="carousel-caption">
+          <h1>Makeup Magic</h1>
+          <p>Color, care and #Skinimalism!</p>
+          <span class="btn primary">See Trending Makeup</span>
+        </div>
+        </a>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button id="prev-slide">&lt;</button>
+      <button id="next-slide">&gt;</button>
+    </div>
+  </section>
+
+  <!-- Categories Quick Links -->
+  <section class="categories">
+    <h2>Shop by Category</h2>
+    <div class="category-grid">
+      <a href="https://www.flipkart.com/beauty-and-grooming/makeup/pr?sid=g9b%2Cffi" target="_blank" class="category-card"><span class="icon-beauty">💄</span> Beauty & Makeup</a>
+      <a href="https://www.flipkart.com/beauty-and-grooming/body-face-skin-care/pr?sid=g9b,ema" target="_blank" class="category-card"><span class="icon-home">🌿</span> Skincare</a>
+      <a href="https://www.flipkart.com/beauty-and-grooming/hair-care-and-accessory/pr?sid=g9b,lcf" target="_blank" class="category-card"><span class="icon-fashion">💇‍♂️</span> Haircare</a>
+      <a href="https://www.flipkart.com/beauty-and-grooming/bath-shower/pr?sid=g9b,5nz" target="_blank" class="category-card"><span class="icon-home">🛁</span> Bath & Shower</a>
+      <a href="https://www.flipkart.com/beauty-and-grooming/shaving-beard-care/pr?sid=g9b,tiz" target="_blank" class="category-card"><span class="icon-sports">🧔</span> Grooming</a>
+    </div>
+  </section>
+
+  <!-- Featured Collections - Beauty Products -->
+  <section class="featured-collections">
+    <h2>Trending Beauty Picks</h2>
+    <div class="product-carousel">
+
+      <!-- Strobe Cream -->
+      <div class="product-card">
+        <a href="https://www.flipkart.com/sotrue-strobe-cream-30gm-instant-illumination-primer-moisturizer-highlighter/p/itm5d0705778d4b4" target="_blank">
+          <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/hgl/h/z/h/strobe-cream-30gm-instant-illumination-primer-moisturizer-highlighter-sotrue-original-imagh8xqxxe8fq7q.jpeg?q=70" alt="Strobe Cream Sotrue">
+          <h3>Sotrue Strobe Cream</h3>
+        </a>
+        <span class="price">₹196</span>
+        <span class="badge trending">Trending</span>
+      </div>
+
+      <!-- DermDoc Night Cream -->
+      <div class="product-card">
+        <a href="https://www.flipkart.com/dermdoc-natural-2-kojic-acid-night-cream-flawless-skin9/p/itm327cc148d60ae" target="_blank">
+          <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/moisturizer-cream/z/m/4/-original-imagjugynvhwqvqw.jpeg?q=70" alt="DermDoc Night Cream">
+          <h3>DermDoc Kojic Acid Night Cream</h3>
+        </a>
+        <span class="price">₹200</span>
+        <span class="badge trending">Trending</span>
+      </div>
+
+      <!-- Pilgrim Vitamin C Serum -->
+      <div class="product-card">
+        <a href="https://www.flipkart.com/pilgrim-10-vitamin-c-face-serum-oily-skin-men-women-skin-brightening/p/itm41b5c7deab6b8" target="_blank">
+          <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/face-serum/5/d/x/30-brightening-face-serums-liquid-pilgrim-original-imagjyffgghxr8g5.jpeg?q=70" alt="Pilgrim Vitamin C Serum">
+          <h3>Pilgrim 10% Vitamin C Serum</h3>
+        </a>
+        <span class="price">₹191</span>
+        <span class="badge trending">Trending</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promotional Banners -->
+  <section class="promo-banners">
+    <div class="promo-card">
+      <a href="https://www.flipkart.com/kozicare-skin-lightening-soap-kojic-acid-bath-combo-glowing/p/itmeacf78cbf559c" target="_blank">
+        <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/soap/h/w/v/300-skin-lightening-soap-with-glutathione-arbutin-koji-acid-pack-3-kojic-original-imagjh57bshzeffr.jpeg?q=70" alt="Kozicare Skin Lightening Soap">
+        <div class="promo-details">
+          <h3>Kozicare Lightening Soap</h3>
+          <p>Up to 47% Off - Brighten & Glow</p>
+          <span class="btn secondary">Shop Now</span>
+        </div>
+      </a>
+    </div>
+    <div class="promo-card">
+      <a href="https://www.flipkart.com/nivea-body-milk-lotion-moisturizer-deep-moisture-serum-hyaluron-almond-oil/p/itm4e9d2b13141b7" target="_blank">
+        <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/body-lotion/u/r/k/-original-imagj7gcsr5yuhsa.jpeg?q=70" alt="Nivea Milk Lotion">
+        <div class="promo-details">
+          <h3>Nivea Deep Moisture Lotion</h3>
+          <p>Best Seller – Now at ₹315</p>
+          <span class="btn secondary">Explore</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Best Sellers / Editor Picks -->
+  <section class="best-sellers">
+    <h2>Best Sellers</h2>
+    <div class="product-grid">
+
+      <!-- Himalaya Face Wash -->
+      <div class="product-card">
+        <a href="https://www.flipkart.com/himalaya-purifying-neem-clinically-proven-fight-against-acne-pimples-100-naturally-derived-neem-both-men-women-face-wash/p/itm591447d599f87" target="_blank">
+          <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/face-wash/r/6/p/400-purifying-neem-face-wash-himalaya-original-imaghm6efj36pjxh.jpeg?q=70" alt="Himalaya Neem Face Wash">
+          <h3>Himalaya Neem Face Wash</h3>
+        </a>
+        <span class="price">₹339</span>
+        <span class="badge bestseller">Best Seller</span>
+      </div>
+
+      <!-- Minimalist Salicylic Acid Serum -->
+      <div class="product-card">
+        <a href="https://www.flipkart.com/minimalist-salicylic-acid-serum-2-acne-blackheads-open-pores/p/itm515e5c554cca5" target="_blank">
+          <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/face-serum/n/j/d/30-salicylic-acid-serum-2-for-acne-blackheads-open-pores-minimalist-original-imagjm7rmjygravk.jpeg?q=70" alt="Minimalist Salicylic Acid Serum">
+          <h3>Minimalist Salicylic Acid Serum</h3>
+        </a>
+        <span class="price">₹188</span>
+        <span class="badge bestseller">Best Seller</span>
+      </div>
+
+      <!-- L'Oreal Paris Total Repair -->
+      <div class="product-card">
+        <a href="https://www.flipkart.com/l-oral-paris-total-repair-5-shampoo-650ml-conditioner-175ml-serum-40ml/p/itm60a00672511fe" target="_blank">
+          <img src="https://rukminim1.flixcart.com/image/832/832/xif0q/shampoo/8/2/h/-original-imagj7hf9xqpgmjj.jpeg?q=70" alt="L'Oreal Paris Total Repair">
+          <h3>L'Oréal Total Repair 5</h3>
+        </a>
+        <span class="price">₹442</span>
+        <span class="badge bestseller">Best Seller</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Trust Benefits Strip -->
+  <section class="trust-strip">
+    <div class="trust-item"><span class="icon-shipping">🚚</span>Free Shipping</div>
+    <div class="trust-item"><span class="icon-returns">🔄</span>Easy Returns</div>
+    <div class="trust-item"><span class="icon-support">🕑</span>24/7 Support</div>
+  </section>
+
+  <!-- Newsletter Signup -->
+  <section class="newsletter-signup">
+    <h2>Stay Updated</h2>
+    <form id="newsletter-form" autocomplete="off">
+      <input type="email" name="email" id="newsletter-email" placeholder="Enter your email" required aria-label="Email address">
+      <button class="btn primary" type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">FAQ</a>
+    </div>
+    <div class="footer-social">
+      <span>Follow Us:</span>
+      <a href="#" aria-label="Facebook"><span class="icon-facebook">📘</span></a>
+      <a href="#" aria-label="Twitter"><span class="icon-twitter">🐦</span></a>
+      <a href="#" aria-label="Instagram"><span class="icon-instagram">📸</span></a>
+    </div>
+    <div class="footer-payment">
+      <span>We Accept:</span>
+      <span class="icon-visa">💳</span>
+      <span class="icon-mastercard">💳</span>
+      <span class="icon-razorpay">💵</span>
+    </div>
+    <div class="footer-copyright">
+      &copy; 2025 ShopSphere. All Rights Reserved.
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
